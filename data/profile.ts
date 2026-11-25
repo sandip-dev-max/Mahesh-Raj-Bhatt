@@ -6,9 +6,8 @@ export const profile = {
   institution: 'Kathmandu University',
   location: 'Dhulikhel, Nepal',
   country: 'Nepal',
-  email: 'mahesh.bhatt@ku.edu.np', // Add a verified professional email before launch.
-  institutionalUrl: 'https://ku.edu.np/contact-detail/196', // Add the verified Kathmandu University profile URL before launch.
-  phone: '9848741565',
+  email: 'mahesh.bhatt@ku.edu.np', 
+  institutionalUrl: 'https://ku.edu.np/contact-detail/196', 
   correspondenceAddress: 'Balkot-2, Bhaktapur',
   portrait: '/images/mahesh-raj-bhatt.png',
   description: 'Assistant Professor of Civil Engineering at Kathmandu University, with academic and professional work in structural engineering and earthquake engineering.'
