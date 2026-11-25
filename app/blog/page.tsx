@@ -1,0 +1,5 @@
+import type { Metadata } from 'next';
+import { BlogCard } from '@/components/blog-card';
+import { getAllPosts } from '@/lib/blog';
+export const metadata: Metadata = { title: 'Blog', description: 'Notes and articles on civil engineering, structural engineering, research, and teaching.' };
+export default function BlogPage() { const posts=getAllPosts(); return <><div className="page-intro container"><span className="eyebrow">BLOG & NOTES</span><h1>Ideas, observations, <em>perspectives.</em></h1><p>Writing on engineering, academic practice, and related subjects.</p></div><section className="container blog-page">{posts.length ? <div className="blog-list">{posts.map(post=><BlogCard key={post.slug} post={post}/>)}</div> : <div className="blog-empty-state"><span className="eyebrow">THE NOTEBOOK</span><h2>New writing will appear here.</h2><p>Articles are published from local Markdown files in the project’s <code>content/blog</code> directory. See the README for the publishing workflow.</p></div>}</section></> }
