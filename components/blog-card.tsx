@@ -6,7 +6,7 @@ export function BlogCard({ post }: { post: BlogPost }) {
   const image = post.coverImage || '/images/structural-engineering-fieldwork.jpg';
   return <article className="blog-card">
     <Link href={`/blog/${post.slug}`} className="blog-card-image" aria-label={`Read ${post.title}`}>
-      <Image src={image} alt="Structural engineering and the built environment" fill sizes="(max-width: 700px) 100vw, 300px" />
+      <Image src={image} alt={post.title} fill sizes="(max-width: 700px) 100vw, 300px" />
     </Link>
     <div className="blog-card-content">
       <div className="blog-meta"><span>{post.category}</span></div>

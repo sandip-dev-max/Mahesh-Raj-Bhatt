@@ -1,0 +1,16 @@
+---
+title: "Write your blog title here"
+date: "2026-01-01"
+excerpt: "Write one short sentence about this blog post."
+coverImage: "/blog/your-photo.jpg"
+published: true
+---
+
+Write your blog post here.
+
+You can add paragraphs, headings, and lists. To add a heading, start a line
+with ## like this:
+
+## Write a section heading here
+
+Add your next paragraph here.
