@@ -3,7 +3,8 @@ import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'Photo Gallery',
-  description: 'Project, fieldwork, teaching, and professional photographs of Mahesh Raj Bhatt.'
+  description: 'Project, fieldwork, teaching, and professional photographs of Mahesh Raj Bhatt.',
+  alternates: { canonical: '/gallery' }
 };
 
 const galleryItems = [

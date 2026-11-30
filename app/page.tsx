@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowUpRight, MoveUpRight } from 'lucide-react';
 import { Hero } from '@/components/hero';
@@ -7,8 +8,14 @@ import { BlogCard } from '@/components/blog-card';
 import { profile, researchInterests } from '@/data/profile';
 import { publications } from '@/data/publications';
 import { getAllPosts } from '@/lib/blog';
+import { siteUrl } from '@/lib/site-url';
+export const metadata: Metadata = {
+ title: 'Assistant Professor of Civil Engineering',
+ description: 'Academic portfolio of Mahesh Raj Bhatt at Kathmandu University, Nepal, featuring research in structural and earthquake engineering, publications, teaching, and projects.',
+ alternates: { canonical: '/' }
+};
 export default function HomePage() {
- const personSchema = { '@context': 'https://schema.org', '@type': 'Person', name: profile.name, jobTitle: profile.role, description: profile.description, affiliation: { '@type': 'CollegeOrUniversity', name: profile.institution }, worksFor: { '@type': 'CollegeOrUniversity', name: profile.institution }, url: process.env.NEXT_PUBLIC_SITE_URL || 'https://example.com' };
+ const personSchema = { '@context': 'https://schema.org', '@type': 'Person', name: profile.name, jobTitle: profile.role, description: profile.description, image: `${siteUrl}${profile.portrait}`, affiliation: { '@type': 'CollegeOrUniversity', name: profile.institution }, worksFor: { '@type': 'CollegeOrUniversity', name: profile.institution }, url: siteUrl, sameAs: [profile.institutionalUrl] };
  const posts = getAllPosts().slice(0, 2);
  return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(personSchema).replace(/</g, '\\u003c')}}/><Hero/><section className="intro-section container"><div className="intro-label"><span className="eyebrow">A SHORT INTRODUCTION</span><span className="section-number">01 — 05</span></div><div className="intro-copy"><h2>Engineering knowledge, <em>built with purpose.</em></h2><p>{profile.name} is an {profile.role.toLowerCase()} in the {profile.department}, {profile.school}, {profile.institution}, Nepal. His academic and professional work spans structural engineering, earthquake engineering, reinforced concrete structures, masonry buildings, structural analysis, and design.</p><Link className="text-link" href="/about">More about Mahesh <ArrowUpRight size={14}/></Link></div></section>
  <section className="research-preview section-pad"><div className="container"><SectionHeading eyebrow="RESEARCH INTERESTS" title="Questions that shape the work." note="Research interests across structural behaviour, seismic effects, materials, and design."/><div className="interest-list">{researchInterests.map((interest, i)=><Link className="interest-item" href={`/research#interest-${i+1}`} key={interest}><span>{String(i+1).padStart(2,'0')}</span><h3>{interest}</h3><MoveUpRight size={17}/></Link>)}</div><div className="section-end-link"><Link className="text-link" href="/research">Explore research and projects <ArrowUpRight size={14}/></Link></div></div></section>

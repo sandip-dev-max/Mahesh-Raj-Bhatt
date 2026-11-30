@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowUpRight, Activity, Building2, Layers3, Waves } from 'lucide-react';
 import { researchInterests, projects } from '@/data/profile';
-export const metadata: Metadata = { title: 'Research', description: 'Research interests and projects involving Mahesh Raj Bhatt in structural and earthquake engineering.' };
+export const metadata: Metadata = { title: 'Research', description: 'Research interests and projects involving Mahesh Raj Bhatt in structural and earthquake engineering.', alternates: { canonical: '/research' } };
 const interestDetails = [
   'Study of the interaction between reinforced-concrete frames and masonry infill, and how infill configuration relates to the overall behaviour of a building.',
   'Understanding structural response to earthquake effects, including dynamic behaviour, vibration, and seismic demand.',

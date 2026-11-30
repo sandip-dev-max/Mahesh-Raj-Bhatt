@@ -1,7 +1,5 @@
 # Mahesh Raj Bhatt — Academic Portfolio
 
-<<<<<<< HEAD
-=======
 A responsive academic portfolio built with **Next.js App Router, TypeScript, Tailwind CSS, and local Markdown/MDX**. The blog is file-based and statically generated: no CMS, database, or backend service is required.
 
 ## Included
@@ -100,8 +98,8 @@ git remote add origin https://github.com/YOUR-ACCOUNT/YOUR-REPOSITORY.git
 git push -u origin main
 ```
 
-2. In Vercel, choose **Add New → Project**, import the GitHub repository, and keep the detected Next.js settings.
-3. Add the environment variable `NEXT_PUBLIC_SITE_URL` with the final canonical website URL, for example `https://maheshrajbhatt.com` (use the real domain you own/control).
+2. In Vercel, choose **Add New → Project**, import the GitHub repository, and keep the detected Next.js settings. A valid project name suggestion is `sandip-dev-max-mahesh-raj-bhatt-web`.
+3. Optionally add `NEXT_PUBLIC_SITE_URL` with the canonical production URL for a custom domain. If unset, the project uses Vercel's assigned production domain; preview deployments are marked `noindex`.
 4. Deploy. Vercel will run the Next.js build and generate the published article pages.
 5. Future article edits: commit and push to the connected branch. Vercel automatically builds and deploys the updated site.
 
@@ -148,5 +146,4 @@ public/
 - The research page only describes the two supplied projects and their stated roles / investigators.
 - Publication links are external links opened in a new tab. No DOI values or missing links have been fabricated.
 - The website uses a static filesystem-based blog. Published article pages are enumerated with `generateStaticParams()`.
-- The `example.com` fallback in metadata, sitemap, and robots is only a safe development default. Set `NEXT_PUBLIC_SITE_URL` before production deployment.
->>>>>>> ed9e3c8 (updated)
+- Local builds use `http://localhost:3000` unless `NEXT_PUBLIC_SITE_URL` is set.

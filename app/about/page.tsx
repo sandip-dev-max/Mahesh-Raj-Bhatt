@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import { ArrowUpRight } from 'lucide-react';
 import { profile, education, employment, courses, supervision, professionalWork, memberships, awards } from '@/data/profile';
-export const metadata: Metadata = { title: 'About', description: 'Academic biography, education, employment, teaching, supervision, professional work, memberships and awards of Mahesh Raj Bhatt.' };
+export const metadata: Metadata = { title: 'About', description: 'Academic biography, education, employment, teaching, supervision, professional work, memberships and awards of Mahesh Raj Bhatt.', alternates: { canonical: '/about' } };
 function SectionLabel({label,emoji}:{label:string;emoji:string}) { return <div className="about-section-label"><span className="about-3d-emoji" aria-hidden="true">{emoji}</span><span className="eyebrow">{label}</span></div> }
 export default function AboutPage() { return <>
   <div className="page-intro container about-page-intro"><span className="eyebrow">ABOUT MAHESH</span><h1>A practice grounded in <em>engineering.</em></h1><p>Academic experience, teaching, research, and professional practice in civil and structural engineering.</p></div>
